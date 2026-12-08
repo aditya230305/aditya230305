@@ -1,6 +1,8 @@
 <div align="center">
   <img src="https://raw.githubusercontent.com/aditya230305/aditya230305/main/assets/profile-banner.svg" alt="Aditya Kumar — Full-stack developer, Applied AI, Product-minded engineering" width="100%" />
 
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=1000&color=536BD0&center=true&vCenter=true&width=560&height=38&lines=Building+full-stack+products;Exploring+applied+AI;Making+useful+software%2C+one+iteration+at+a+time" alt="Building full-stack products, exploring applied AI, and making useful software one iteration at a time" /></a>
+
   <a href="https://www.linkedin.com/in/aditya-kumar-865422271/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://leetcode.com/u/aditya230305/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
   <a href="https://github.com/aditya230305"><img src="https://img.shields.io/badge/GitHub-aditya230305-24292F?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
