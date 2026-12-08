@@ -1,4 +1,6 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/aditya230305/aditya230305/main/assets/aditya-mark.svg" alt="Aditya Kumar monogram logo" width="56" height="56" />
+
   <img src="https://raw.githubusercontent.com/aditya230305/aditya230305/main/assets/profile-banner.svg" alt="Aditya Kumar — Full-stack developer, Applied AI, Product-minded engineering" width="100%" />
 
   <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2400&pause=1000&color=536BD0&center=true&vCenter=true&width=560&height=38&lines=Building+full-stack+products;Exploring+applied+AI;Making+useful+software%2C+one+iteration+at+a+time" alt="Building full-stack products, exploring applied AI, and making useful software one iteration at a time" /></a>
