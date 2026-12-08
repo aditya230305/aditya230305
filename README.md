@@ -1,0 +1,45 @@
+<div align="center">
+  <img src="https://raw.githubusercontent.com/aditya230305/aditya230305/main/assets/profile-banner.svg" alt="Aditya Kumar — Full-stack developer, Applied AI, Product-minded engineering" width="100%" />
+
+  <a href="https://www.linkedin.com/in/aditya-kumar-865422271/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://leetcode.com/u/aditya230305/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+  <a href="https://github.com/aditya230305"><img src="https://img.shields.io/badge/GitHub-aditya230305-24292F?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+## Hey, I'm Aditya 👋
+
+I'm a B.Tech student at **ABES Engineering College** who enjoys building practical software—from polished web products to AI-assisted workflows. I care about clear user experiences, useful engineering, and understanding how things work under the hood.
+
+### What I'm working on
+
+- Building full-stack applications with **React, Next.js, TypeScript, and Python**.
+- Exploring applied AI: retrieval, document understanding, and evidence-grounded outputs.
+- Practicing data structures and algorithms on [LeetCode](https://leetcode.com/u/aditya230305/).
+
+## Selected projects
+
+| Project | What it does |
+| --- | --- |
+| [**ReproForge**](https://github.com/aditya230305/ReproForge) · [Live app ↗](https://repro-forge-nine.vercel.app/) | An investigation workspace for tracking software issues, connecting evidence, and reviewing AI-generated debugging leads. |
+| [**MedLens AI**](https://github.com/aditya230305/MEDLENS_AI) · [Live demo ↗](https://medlens-ai-iota.vercel.app/) | A medical-report workflow that combines OCR, structured extraction, retrieval, and plain-language summaries. |
+| [**IntelliFi**](https://github.com/aditya230305/IntelliFi) | A personal-finance app for organizing income, expenses, budgets, savings goals, and spending insights. |
+| [**Smart Notes Generator**](https://github.com/aditya230305/Smart-Notes-Genrator) · [Live demo ↗](https://smart-notes-genrator-six.vercel.app/) | Turns lecture transcripts into structured study notes and downloadable Word documents. |
+
+## Tools I use
+
+<div>
+  <img src="https://img.shields.io/badge/JavaScript-222?style=flat&logo=javascript" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-222?style=flat&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-222?style=flat&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-222?style=flat&logo=next.js" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Python-222?style=flat&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-222?style=flat&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-222?style=flat&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-222?style=flat&logo=docker&logoColor=2496ED" alt="Docker" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Always learning. Always building.</sub>
+</div>
