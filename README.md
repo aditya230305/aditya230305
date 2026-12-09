@@ -25,6 +25,7 @@ I'm a B.Tech student at **ABES Engineering College** who enjoys building practic
 | [**ReproForge**](https://github.com/aditya230305/ReproForge) · [Live app ↗](https://repro-forge-nine.vercel.app/) | An investigation workspace for tracking software issues, connecting evidence, and reviewing AI-generated debugging leads. |
 | [**MedLens AI**](https://github.com/aditya230305/MEDLENS_AI) · [Live demo ↗](https://medlens-ai-iota.vercel.app/) | A medical-report workflow that combines OCR, structured extraction, retrieval, and plain-language summaries. |
 | [**IntelliFi**](https://github.com/aditya230305/IntelliFi) | A personal-finance app for organizing income, expenses, budgets, savings goals, and spending insights. |
+| [**FinFlow Expense Tracker**](https://github.com/aditya230305/finflow-expense-tracker) · [Live app ↗](https://finflow-expense-tracker.vercel.app/) | A full-stack expense tracker with budgets, analytics, event spending, and account management. |
 | [**Smart Notes Generator**](https://github.com/aditya230305/Smart-Notes-Genrator) · [Live demo ↗](https://smart-notes-genrator-six.vercel.app/) | Turns lecture transcripts into structured study notes and downloadable Word documents. |
 
 ## Tools I use
