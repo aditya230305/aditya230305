@@ -20,13 +20,38 @@ I'm a B.Tech student at **ABES Engineering College** who enjoys building practic
 
 ## Selected projects
 
-| Project | What it does |
-| --- | --- |
-| [**ReproForge**](https://github.com/aditya230305/ReproForge) · [Live app ↗](https://repro-forge-nine.vercel.app/) | An investigation workspace for tracking software issues, connecting evidence, and reviewing AI-generated debugging leads. |
-| [**MedLens AI**](https://github.com/aditya230305/MEDLENS_AI) · [Live demo ↗](https://medlens-ai-iota.vercel.app/) | A medical-report workflow that combines OCR, structured extraction, retrieval, and plain-language summaries. |
-| [**IntelliFi**](https://github.com/aditya230305/IntelliFi) | A personal-finance app for organizing income, expenses, budgets, savings goals, and spending insights. |
-| [**FinFlow Expense Tracker**](https://github.com/aditya230305/finflow-expense-tracker) · [Live app ↗](https://finflow-expense-tracker.vercel.app/) | A full-stack expense tracker with budgets, analytics, event spending, and account management. |
-| [**Smart Notes Generator**](https://github.com/aditya230305/Smart-Notes-Genrator) · [Live demo ↗](https://smart-notes-genrator-six.vercel.app/) | Turns lecture transcripts into structured study notes and downloadable Word documents. |
+<div align="center">
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/aditya230305/ReproForge"><img src="https://image.thum.io/get/width/900/crop/560/wait/5/https://repro-forge-nine.vercel.app/" alt="ReproForge live website preview" width="100%" /></a>
+        <h3><a href="https://github.com/aditya230305/ReproForge">ReproForge</a></h3>
+        <p>An investigation workspace for tracking software issues, connecting evidence, and reviewing AI-generated debugging leads.</p>
+        <a href="https://repro-forge-nine.vercel.app/">Live app ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/aditya230305/MEDLENS_AI"><img src="https://image.thum.io/get/width/900/crop/560/wait/5/https://medlens-ai-iota.vercel.app/" alt="MedLens AI live website preview" width="100%" /></a>
+        <h3><a href="https://github.com/aditya230305/MEDLENS_AI">MedLens AI</a></h3>
+        <p>A medical-report workflow combining OCR, structured extraction, retrieval, and plain-language summaries.</p>
+        <a href="https://medlens-ai-iota.vercel.app/">Live demo ↗</a>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/aditya230305/finflow-expense-tracker"><img src="https://image.thum.io/get/width/900/crop/560/wait/5/https://finflow-expense-tracker.vercel.app/" alt="FinFlow Expense Tracker live website preview" width="100%" /></a>
+        <h3><a href="https://github.com/aditya230305/finflow-expense-tracker">FinFlow Expense Tracker</a></h3>
+        <p>A full-stack expense tracker with budgets, analytics, event spending, and account management.</p>
+        <a href="https://finflow-expense-tracker.vercel.app/">Live app ↗</a>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/aditya230305/Smart-Notes-Genrator"><img src="https://image.thum.io/get/width/900/crop/560/wait/5/https://smart-notes-genrator-six.vercel.app/" alt="Smart Notes Generator live website preview" width="100%" /></a>
+        <h3><a href="https://github.com/aditya230305/Smart-Notes-Genrator">Smart Notes Generator</a></h3>
+        <p>Turns lecture transcripts into structured study notes and downloadable Word documents.</p>
+        <a href="https://smart-notes-genrator-six.vercel.app/">Live demo ↗</a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ## Tools I use
 
